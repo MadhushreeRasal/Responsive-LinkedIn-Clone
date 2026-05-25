@@ -1,0 +1,525 @@
+/* General classes */
+*{
+	margin:0;
+	padding:0;
+}
+body{
+	background-color:whitesmoke;
+	font-size:2.5vh;
+}
+a:link,
+a:visited{
+	text-decoration:none;
+	color:inherit;
+}
+.white{
+	background-color:white;
+}
+.grey{
+	color:grey;
+}
+.bold{
+	font-weight:bold;
+}
+.small{
+	font-size:2.3vh;
+}
+.font{
+	font-size:4.6vh;
+}
+.font:hover{
+	color:black;
+}
+.pointer{
+	cursor:pointer;
+}
+.blue{
+	color:#0096FF;
+}
+.hover:hover{
+	background-color:whitesmoke;
+}
+.space-between{
+	display:flex;
+	justify-content:space-between;
+}
+.underline:hover{
+	text-decoration:underline;
+}
+.name{
+	margin:1vh 0;
+}
+
+/* Navigation bar - Desktop */
+nav{
+	position:fixed;
+	width:100%;
+	z-index:20;
+}
+.profile-pic{
+	height:25px;
+	border-radius:50%;
+	border:1px solid grey;
+}
+.searchbar{
+	padding:max(0.7%, 5px) 15%;
+	border-radius:20px;
+}
+table{
+	width:100%;
+	text-align:center;
+}
+.tr{
+	display:flex;
+	justify-content:space-evenly;
+}
+.selected{
+	border-bottom:2px solid black; 
+	padding:0 10px;
+}
+#me{
+	border-right:1px solid grey;
+	padding-right:10px;
+	position:relative;
+}
+
+.me-dropdown{
+	display:none;
+	width:230px;
+	background-color:white;
+	padding:8px;
+	position:fixed;
+	top:60px;
+	right:23%;
+	color:black;
+	text-align:left;
+	font-size:16px;
+	border-radius:8px;
+	border:1px solid grey;
+	z-index:7;
+}
+#me:hover .me-dropdown{
+	display:block;	
+}
+.verify{
+	background-color:#0096FF;
+	border-radius:30px;
+	padding:7px 15px;
+	color:white;
+	margin:5px 0;
+}
+.verify:hover{
+	background-color:#007AD1;
+}
+.view-profile{
+	color:#0096FF;
+	border:1px solid #0096FF;
+	border-radius:30px;
+	padding:7px 15px;
+	margin:5px 0;
+}
+.view-profile:hover{
+	color:#007AD1;
+	border:1px solid #007AD1;
+	background-color:azure;
+}
+.blueshine:hover{
+	color:#0096FF;
+}
+
+.business-dropdown{
+	display:none;
+	width:45%;
+	height:340px;
+	overflow-y:scroll;
+	background-color:white;
+	z-index:3;
+	border-radius:8px;
+	color:black;
+	font-size:16px;
+	text-align:left;
+	padding:3% 3% 50px 3%;
+	position:fixed;
+	right:10%;
+	top:60px;
+	border:1px solid grey;
+}
+#business:hover .business-dropdown{
+	display:flex;
+}
+.apps{
+	border-right:1px solid grey;
+	padding-right:5%;
+}
+.apps div{
+	margin:25px 10px;
+}
+
+.business p{
+	margin:25px 23px;
+}
+.business{
+	padding-left:5%;
+}
+
+.premium-dropdown{
+	background-color:white;
+	width:450px;
+	position:relative;
+	z-index:12;
+	border-radius:8px;
+	min-height:550px;
+	font-size:16px;
+	margin:auto;
+	padding:1%;
+	color:black;
+	top:2px;
+}
+#dropdown-premium:hover .bg-premium{
+	display:block;
+}
+.bg-premium{
+	background-color:rgba(0,0,0,0.5); 
+	width:100%;
+	display:none;
+	z-index:5;
+	position:fixed;
+	top:0;
+	right:0;
+	text-align:left;
+}
+.premium-hover{
+	background-color:#FFDB58;
+	padding:7px 30px;
+	width:fit-content;
+	border-radius:30px;
+	margin:65% 2% 2% 2%;
+	
+}
+.premium-hover:hover{
+	background-color:#DBAE0B;
+}
+/* Top Navigation bar for mobile or tablet */
+
+.top-nav{
+	display:none;
+}
+
+/* Bottom Navigation Bar for mobile or tablet */
+
+.bottom-nav{
+	display:none;
+}
+
+/* Main section*/
+main{
+	padding:60px 3px 50px 3px;
+	display:flex;
+	justify-content:space-around;
+}
+/* about me - left section of main page */
+.left{
+	margin:1%;
+	border-radius:5px;
+	width:350px;
+}
+.me{
+	border:1px solid grey;
+	border-radius:5px;
+	margin:3%;
+	background-color:#fff;
+}
+.bg{
+	width:100%;
+	height:100px;
+}
+.pfp{
+	border-radius:50%;
+	width:25%;
+	border:2px solid grey;
+	z-index:3;
+	margin:-15% 0 0% 5%;
+}
+.about{
+	padding:0 5% 3% 5%;
+}
+.name{
+	margin:1vh 0;
+}
+.pic{
+	border:1px solid black;
+	width:25px;
+	height:25px;
+	margin:5% 5% 5% 5%;
+}
+.abt{
+	display:flex;
+}
+
+/* footer */
+
+.footer{
+	margin-top:10%;
+	text-align:center;
+	/*position:sticky;
+	top:340px;*/
+}
+.li{
+	display:flex;
+	justify-content:space-around;
+	padding:0;
+}
+.sign{
+	height:15px;
+	padding:4px 6px 0 0;
+}
+.underline:hover{
+	text-decoration:underline;
+	cursor:pointer;
+}
+
+/* Right section of the main section - Jobs */
+.right{
+	flex:1;
+}
+.hidden-header{
+	display:none;
+	border:none;
+	padding:10px;
+	margin-bottom:30px;
+}
+.right section{
+	padding:2%;
+	margin-right:100px;
+	border-radius:8px;
+	background-color:white;
+	margin:2% 4% 2% 2%;
+	border:1px solid lightgrey;
+}
+.ad-image{
+	height:23vh;
+}
+.sticker-doodle{
+	height:5vh;
+	padding:0 2vh;
+}
+.post-job{
+	background-color:#0096FF;
+	border-radius:30px;
+	margin-top:10%;
+	padding:1vh 3vw;
+	text-align:center;
+	width:fit-content;
+	color:white;
+}
+.post-job:hover{
+	background-color:#007AD1;
+}
+
+.jobpicks{
+	background-color:white;
+	border-radius:8px;
+	padding:25px;
+}
+
+.Premium{
+	border-top:3px solid gold;
+}
+
+/* Messaging drawer */
+
+aside{
+	z-index:4;
+	position:fixed;
+	bottom:0;
+	right:3%;
+	width:30%;
+	border:1px solid grey;
+	border-radius:5px 5px 0 0;
+	background-color:white;
+}
+
+.flex{
+	display:flex;
+	justify-content:space-evenly;
+}
+
+.span{
+	display:flex;
+	justify-content:space-between;
+}
+.hidden{
+	display:none;
+}
+#message:checked ~ .visible{
+	display:block;
+}
+.msg{
+	margin:2% 4% 1% 3%;
+}
+.msg-pfp{
+	width:40px;
+	height:40px;
+	border:1px solid grey;
+	border-radius:50%;
+	margin:5% 3% 0 1%; 
+}
+header{
+	border-bottom:1px solid grey;
+}
+header:hover{
+	background-color:lightgrey;
+}
+.aside{
+	padding:10px;
+	margin-top:10px;
+	border-radius:50%;
+}
+.aside:hover{
+	background-color:whitesmoke;
+}
+.visible{
+	height:70vh;
+	text-align:center;
+	display:none;
+}
+.input{
+	width:80%;
+	padding:2% 3%;
+	color:darkgrey;
+	margin: 2% auto;
+	background-color:#CDE9FA;
+	border:1px solid #CDE9FA;
+}
+.input:hover{
+	border:1px solid black;
+}
+.nothing{
+	width:40%;
+	margin:5% auto;
+}
+.no{
+	font-size:1.3rem;
+}
+.send{
+	padding:2% 4%;
+	margin:2% auto;
+	width:50%;
+	border:2px solid grey;
+	border-radius:40px;
+}
+.send:hover{
+	border:2px solid black;
+	background-color:whitesmoke;
+	font-weight:bold;
+}
+.type1{
+	color:green;
+	border-bottom:2px solid green;
+	width:30%;
+	margin:0;
+	text-align:center;
+	padding:4%;
+}
+.type{
+	width:30%;
+	margin:0;
+	text-align:center;
+	padding:4%;
+}
+.type:hover,
+.type1:hover{
+	background-color:lightgrey;
+	padding:4%;
+}
+
+@media(max-width:930px){
+	.small{
+		font-size:0.7rem;
+	}
+	.nav{
+		display:none;
+	}
+	.job-posting-ad{
+		
+	}
+	.ad-image{
+		width:28vw;
+		height:20vw;
+		margin:auto;
+	}
+	.top-nav{
+		display:block;
+		position:fixed;
+		top:0;
+		background-color:white;
+		display:flex;
+		justify-content:space-evenly;
+		padding:1vh 2vw;
+	}
+	.searchbar{
+		padding:max(5px,1%) 2%;
+		width:max(150px,45vw);;
+	}
+	.bottom-nav{
+		display:block;
+		position:fixed;
+		width:100%;
+		height:fit-content;
+		text-align:center;
+		left:0;
+		bottom:0;
+		z-index:3;
+		padding:0;
+		background-color:white;
+		display:flex;
+		justify-content:space-evenly;
+		box-sizing:border-box;
+	}
+	.hidden-header{
+		display:flex;
+		justify-content:space-between;
+	}
+	aside{
+		display:none;
+	}
+	.left{
+		width:300px;
+	}
+	.sticker-doodle{
+		height:10vw;
+		width:8vw;
+		padding:0 6vw;
+	}
+}
+
+@media(max-width:450px){
+	body{
+		font-size:2vh;
+	}
+	.small{
+		font-size:1.6vh;
+	}
+	.font{
+		font-size:3.5vh;
+	}
+	.bottom-nav{
+		height:fit-content;
+	}
+	main{
+		display:block;
+	}
+	/* about me - left section of main page */
+	.left{
+		display:none;
+	}
+	.right{
+		width:100%;
+	}
+	.ad-image{
+		width:43vw;
+		height:40vw;
+	}
+	.sticker-doodle{
+	}
+}

@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>LinkedIn Jobs</title>
+		<meta charset="UTF-8">
+		<meta name="description" content="">
+		<meta name="keyword" content="">
+		<meta name="author" content="">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="jobs.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	</head>
+	<body>
+		<!-- Desktop Navigation bar -->
+		<nav class="white">
+			<table class="nav" style="font-size:3vh;">
+				<tr>
+					<td style="padding:0 10%; color:white;"> ................</td>
+					<td class="font grey"><img src="https://static.vecteezy.com/system/resources/thumbnails/031/737/171/small/linkedin-icon-linkedin-social-media-logo-free-png.png" alt="logo" height="50px" ></td>
+					<td class="font grey"><input type="searchbar" class="searchbar" placeholder="search" name="search" id="search" ></td>
+					<td style="padding:0 10%; color:white;">............</td>
+					<td class="font grey"><a href="index.html"><i class="ri-home-4-fill"></i><br><span class="small">Home</span></a></td>
+					<td class="font grey"><a href="my-network.html"><i class="ri-group-3-fill"></i><br><span class="small">My Network</span></a></td>
+					<td class="font selected"><a href="jobs.html"><i class="ri-briefcase-4-fill"></i><br><span class="small">Jobs</span></a></td>
+					<td class="font grey"><a href="messaging.html"><i class="ri-chat-1-fill"></i><br><span class="small">Messaging</span></a></td>
+					<td class="font grey"><a href="notification.html"><i class="ri-notification-3-fill"></i><br><span class="small">Notification</span></a></td>
+					<td class="font grey" id="me">
+					<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS_lSNw7Ee7u6J7SWu5Ku6BP6H3kMcOI9TFw&s" alt="" class="profile-pic"><br><span class="small">Me <i class="ri-arrow-down-s-fill"></i> </span>
+						<div class="me-dropdown">
+							<table class="">
+								<tr>
+									<td style="padding-right:5px;">
+										<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS_lSNw7Ee7u6J7SWu5Ku6BP6H3kMcOI9TFw&s" alt="profile-pic" height="50px" style="border-radius:50%; border:1px solid grey; background-color:grey;">
+									</td>
+									<td style="text-align:left;">
+										<a href="me-page.html"><p class="bold">Madhushree Rasal</p></a>
+										<a href="me-page.html"><p style="font-size:15px;">Student at Vivekanand Arts,<br>Sardar Dalip Singh Commerce<br>& Science College (BAMU<br>University)</p></a>
+									</td>
+								</tr>
+							</table>
+							<div style="display:flex; justify-content:space-between;">
+								<a href="me-page.html"><div class="view-profile">View Profile</div></a>
+								<a href="me-page.html"><div class="verify">Verify now</div></a>
+							</div>
+							<hr class="name">
+							<p style="padding-top:10px;" class="bold name">Account</p>
+							<p style="padding-top:10px;"  class="grey name"><i style="color:goldenrod" class="ri-checkbox-multiple-blank-fill"></i><span class="blueshine">Redeem Premium Free Trial</span></p>
+							<p style="padding-top:10px;"  class="grey underline name">Settings & Privacy</p>
+							<p style="padding-top:10px;"  class="grey name underline">Help</p>
+							<p style="padding-top:10px;"  class="grey underline name">Language</p>
+							<hr style="margin-top:10px;"  class="name">
+							<p style="padding-top:10px;"  class="bold name">Manage</p>
+							<p style="padding-top:10px;"  class="grey underline name">Posts & Activity</p>
+							<p style="padding-top:10px;"  class="grey underline name">Job Posting Account</p>
+							<hr class="name">
+							<p  style="padding-top:10px;" class="grey underline name">Sign Out</p>	
+						</div>
+					</td>
+					<td class="font grey" id="business">
+						<p><i class="ri-grid-fill"></i><br><span class="small">For Business</span></p>
+						
+						<div class="business-dropdown">
+							<section class="apps">
+								<h3>My Apps</h3>
+								<div class="underline">
+									<span class="font" style="color:#0096ff;"><i class="ri-compass-3-fill"></i> </span>
+									Sell
+								</div>
+								<div class="underline">
+									<span class="font" style="color:#0096ff;"><i class="ri-group-2-fill"></i> </span>
+									Groups
+								</div>
+								<p class="grey">Talent</p>
+								<div class="underline">
+									<span class="font" style="color:#0096ff;"><i class="ri-bar-chart-box-fill"></i> </span>
+									Talent Insights
+								</div>
+								<div class="underline">
+									<span class="font" style="color:#0096ff;"><i class="ri-timeline-view"></i> </span>
+									Post a Job
+								</div>
+								<p class="grey">Sales</p>
+								<div class="underline">
+									<span class="font" style="color:#0096ff;"><i class="ri-check-double-fill"></i> </span>
+									Services Marketplace
+								</div>
+								<p class="grey">Marketing</p>
+								<div class="underline">
+									<span class="font" style="color:#0096ff;"><i class="ri-scan-2-fill"></i> </span>
+									Advertise
+								</div>
+								<p class="grey">Learning</p>
+								<div class="underline" style="padding-bottom:50px;">
+									<span class="font" style="color:#0096ff;"><i class="ri-movie-line"></i> </span>
+									Learning
+								</div>
+							</section>
+							<section class="business">
+								<h3>Explore more for business</h3>
+								<p class="underline">Hire on LinkedIn <br><span class="grey small">Find, attract and recruit talent</span></p>
+								<p class="underline">Sell with LinkedIn <br><span class="grey small">unlock sells opportunities</span></p>
+								<p class="underline">Post a job for free <br><span class="grey small">Get Qualigied applicants quickly</span></p>
+								<p class="underline">Advertise on LinkedIn <br><span class="grey small">Acquire customers and grow your business</span></p>
+								<p class="underline">Get started with Premium <br><span class="grey small">Expand and leevrage your network</span></p>
+								<p class="underline">Learn with LinkedIn <br><span class="grey small">Courses to develop your employees</span></p>
+								<p class="underline">Admin Center <br><span class="grey small">Manage billing and account details</span></p>
+								<div class="underline" style="margin:40px 23px;">Create a Company Page <i class="ri-add-large-fill"></i>	</div>
+							</section>
+						</div>
+					</td>
+					
+					<td class="font grey" id="dropdown-premium">
+							<i style="color:goldenrod" class="ri-checkbox-multiple-blank-fill"></i><br>
+							<span class="small">Try Premium for ₹0</span>
+						
+						<div class="bg-premium">
+						<div class="premium-dropdown">
+							<p class="bold" style="text-align:right;"><i class="ri-close-large-fill"></i></p>
+							<p class="font">Madushree, job search smarter</p>
+							<p style="color:#303030;">
+								<span class="font" style="color:goldenrod;"><i class="ri-check-fill"></i> </span>
+								See jobs where you’d be a top applicant
+							</p>
+							<p style="color:#303030;">
+								<span class="font" style="color:goldenrod;"><i class="ri-check-fill"></i> </span>
+								Directly message recruiters with InMail
+							</p>
+							<p style="color:#303030;">
+								<span class="font" style="color:goldenrod;"><i class="ri-check-fill"></i> </span>
+								Get cover letter and resume tips
+							</p>
+							<p style="color:#303030;">
+								<span class="font" style="color:goldenrod;"><i class="ri-check-fill"></i> </span>
+								Join live talks with career experts
+							</p>
+							
+							<div style="display:flex;">
+								<img src="https://us1.discourse-cdn.com/bubble/original/3X/7/f/7f869d49e1abaf2c510315ec3f17d7d9fa84ccdc.jpeg" alt="profile pictures" height="30px" style="margin:10px 5px 0 0;">
+								<div class="small grey" style="padding-top:15px;">Millions of members use Premium</div>
+							</div>
+							
+							<div class="premium-hover">
+								Try 1 month of Premium for Rs.0
+							</div>
+							
+							<p class="small grey">1-month free trial. Easy to cancel. We’ll remind you 7 days before your trial ends.</p>
+						</div>
+						</div>
+					</td>
+					
+					<td style="padding:0 10%; color:white;">..........</td>
+				</tr>
+			</table>
+			
+			<!-- Navigation bar for mobile and tablet  -->
+			<table class="top-nav" style="width:100%;">
+				<tr class="grey">
+					<td style="">
+						<a href="me-page.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS_lSNw7Ee7u6J7SWu5Ku6BP6H3kMcOI9TFw&s" alt="profile image" class="profile-pic"></a>
+					</td>
+					<td style="padding:0 10px;">
+						<input type="searchbar" style="padding:5px 10px;" class="searchbar" placeholder="search" name="search" id="search" >
+					</td>
+					<td class="font grey" style="">
+						<a href="messaging.html"><i class="ri-chat-1-fill"></i></a>
+					</td>
+				</tr>
+			</table>
+			
+			<!-- Bottom navigation bar for mobile or tablet-->
+			<ul type="none" class="bottom-nav">
+				<a href="index.html"><li class="font grey"><i class="ri-home-4-fill"></i><br><span class="small">Home</span></li></a>
+				<a href="my-network.html"><li class="font grey"><i class="ri-group-3-fill"></i><br> <span class="small">My Network</span></li></a>
+				<a href=""><li class="font grey"><i class="ri-add-box-fill"></i><br> <span class="small">Post</span></li></a>
+				<a href="notification.html"><li class="font grey"><i class="ri-notification-3-fill"></i><br><span class="small">Notifications</span></li></a>
+				<a href="jobs.html"><li class="font "><i class="ri-briefcase-4-fill"></i><br><span class="small">Jobs</span></li></a>
+			</ul>
+		</nav>
+		
+		<!-- Main Section  -->
+		<main>
+			<!-- left Side - About me -->
+			<section class="left">
+				<div class="me">
+					<img class="bg" src="https://plus.unsplash.com/premium_photo-1661964032747-d08ef40d4083?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEyfHx8ZW58MHx8fHx8" alt="image">
+					<img class="pfp" src="https://hips.hearstapps.com/hmg-prod/images/dog-puppy-on-garden-royalty-free-image-1586966191.jpg?crop=0.752xw:1.00xh;0.175xw,0&resize=1200:*" alt="profile pic">
+					<div class="about">
+						<h3 class="name">Madhushree Rasal</h3>
+						<p class="small name">Student at Vivekanand Arts, Sardar Dalip Singh Commerce & Science...</p>
+						<p class="small grey name">Chhatrapati Sambhajinagar,<br>Maharashtra</p>
+					</div>
+					<div class="abt">
+						<img class="pic" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="about">
+						<p class="bold small">Vivekanand Arts, Sardar Dalip Singh Commerce & Science College (BAMU University)</p>
+					</div>
+				</div>
+				
+				<section class="me">
+					<p class="bold hover name" style="font-size:20px; padding:2%;"><i class="ri-menu-fill"></i> Preferences</p>
+					<p class="bold hover name" style="font-size:20px; padding:2%;"><i class="ri-bookmark-fill"></i> Job tracker</p>
+					<p class="bold hover name" style="font-size:20px; padding:2%;"><i style="color:goldenrod" class="ri-checkbox-multiple-blank-fill"></i> My Career Insights</p>
+					<hr>
+					<p class="blue hover" style="font-size:20px; padding:2%;"><i class="ri-edit-box-line" style="font-size:30px;"></i> Post a free Job</p>
+				</section>
+				<!-- Footer -->
+				<div class="footer">
+					<ul class="li" type="none">
+						<a href=""><li class="small grey underline">About</li></a>
+						<a href=""><li class="small grey underline">Accessibility</li></a>
+						<a href=""><li class="small grey underline">Help<span style="color:whitesmoke">_</span>Center</li></a>
+					</ul>
+					<ul class="li" type="none">
+						<a href=""><li class="small grey underline">Privacy<span style="color:whitesmoke">_</span>&<span style="color:whitesmoke">_</span>Terms<span style="color:whitesmoke">_</span><i class="ri-arrow-down-s-fill"></i></li></a>
+						<a href=""><li class="small grey underline">Ad<span style="color:whitesmoke">_</span>Choices</li></a>
+					</ul>
+					<ul class="li" type="none">
+						<a href=""><li class="small grey underline">Advertising</li></a>
+						<a href=""><li class="small grey underline">Business<span style="color:whitesmoke">_</span>Services<span style="color:whitesmoke">_</span><i class="ri-arrow-down-s-fill"></i></li></a>
+					</ul>
+					<ul class="li" type="none">
+						<a href=""><li class="small grey underline">Get<span style="color:whitesmoke">_</span>the<span style="color:whitesmoke">_</span>LinkedIn<span style="color:whitesmoke">_</span>app</li></a>
+						<a href=""><li class="small grey underline">More</li></a>
+					</ul>
+					<p class="small" style="margin-top:15px;"><img class="sign" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/LinkedIn_2021.svg/1200px-LinkedIn_2021.svg.png" alt="Logo"><span style="margin-bottom:40px;">LinkedIn Corporation &copy 2025</span></p>
+				</div>
+			</section>
+			
+			<!-- Right section- job -->
+			<section class="right">
+				<!-- job post ad -->
+				<section class="white span job-posting-ad" style="padding:20px; border-radius:8px;">
+					<div class="" style="width:50%;">
+						<p style="font-size:20px;" class="bold">Find a great hire, fast</p><br>
+						<p class="grey">Post a free joband get #Hiring frame on your profile</p>
+						<div class="post-job">Post job for free</div>
+					</div>
+					<div class="" style="width:50%;">
+						<div class="space-between">
+							<p> </p>
+							<p class=" hover" style="border-radius:50%; padding:10px; text-align:right; width:fit-content;"><i class="ri-close-large-fill"></i></p>
+						</div>
+						<img src="https://media.istockphoto.com/id/2152028697/vector/office-talk-at-desk.jpg?s=612x612&w=0&k=20&c=ERHhy4yR-YKzdX5_SxtZjTExgMS1M5SUb3k8Y3CAsEI=" alt="image" class="ad-image">
+					</div>
+				</section>
+				
+				<!-- Top picks section -->
+				<section class="">
+					<h3>Top job picks for you</h3>
+					<p class="grey">Based on your profile, preferences, and activity like applies searches and saves</p>
+					
+					<!-- job Posts -->
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://static.vecteezy.com/system/resources/thumbnails/047/656/219/small/abstract-logo-design-for-any-corporate-brand-business-company-vector.jpg" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Web Developer</p>
+								<p>Accenture in India <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> Pune Division</p>
+								<p class="small grey">1 week ago</p>
+							</div>
+						</div>
+						<span class="bold aside" style="text-align:right; width:fit-content; margin-bottom:23px;"><i class="ri-close-large-fill"></i></span>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://img.freepik.com/premium-vector/creative-elegant-abstract-minimalistic-logo-design-vector-any-brand-company_1253202-137644.jpg?semt=ais_hybrid&w=740&q=80" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Front-End Developer Intern</p>
+								<p>Dexter's Tech <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> India (Remote)</p>
+								<p class="small grey">12 hours ago</p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-5746111ce930e4340aa34a9eb626a302_screen.jpg?ts=1671431883" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">HTML / CSS Developer Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">10 hours ago.<span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					<!--show all-->
+					<p class="hover" style="text-align:center; padding:1%;">Show all <i style="font-size:20px;" class="ri-arrow-right-long-line"></i></p>
+				</section>
+				
+				<!-- Premium Section Ad -->
+				<section class="Premium" style="border-top:4px solid gold;">
+					<p><i  style="color:goldenrod;" class="ri-shadow-fill"></i> Premium</p>
+					<h3>Jobs where you are more likely to hear back</h3>
+					<p class="grey">Based on your chances of hearing back</p>
+					
+					<div class="abt" style="margin-top:15px;">
+						<img src="https://media.licdn.com/dms/image/v2/D4E12AQEud3Ll5MI7cQ/article-inline_image-shrink_1000_1488/article-inline_image-shrink_1000_1488/0/1660833954461?e=2147483647&v=beta&t=1e_UbOwhBjrbh6dYElFz-hUdQy2gltC1XWh2NxkigvI" alt="profile picture" height="60px" style="border-radius:50%; margin-right:10px;">
+						<div>
+							<p class="bold">Apply smarter with jobs personalized for you</p>
+							<div style="display:flex;">
+								<img src="https://us1.discourse-cdn.com/bubble/original/3X/7/f/7f869d49e1abaf2c510315ec3f17d7d9fa84ccdc.jpeg" alt="profile pictures" height="30px" style="margin:10px 5px 5px 10px;">
+								<div class="small grey" style="padding-top:15px;">Millions of members use Premium</div>
+							</div>
+							<div class="premium-hover" style="margin:10px 0 ;">Try Premium for Rs.0</div>
+							<p class="small grey name">1-month free trial. Easy to cancel. We’ll remind you 7 days before your trial ends.</p>
+						</div>
+					</div>	
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-5746111ce930e4340aa34a9eb626a302_screen.jpg?ts=1671431883" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">HTML / CSS Developer Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-e089327a5c476ce5c70c74f7359c5898_screen.jpg?ts=1672291305" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">UI /UX Design Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					<!--Show all-->
+					<p class="hover" style="text-align:center; padding:1%;">Show all <i style="font-size:20px;" class="ri-arrow-right-long-line"></i></p>
+				</section>
+				
+				
+				<!-- Explore Section for jobs -->
+				<section class="">
+					<h3>Explore with job collections</h3>
+					<table style="width:fit-content;">
+						<tr class="bold grey">
+							<td style="padding:1vw; color:black; border-bottom:2px solid black;">
+								<img src="https://cdn-icons-png.flaticon.com/512/5780/5780361.png" alt="icon" class="sticker-doodle"><br>Easy Apply
+							</td>
+							<td>
+								<img src="https://cdn-icons-png.flaticon.com/512/6135/6135586.png" alt="icon" class="sticker-doodle"><br>Remote
+							</td>
+							<td>
+								<img src="https://png.pngtree.com/recommend-works/png-clipart/20260404/ourmid/pngtree-red-and-white-three-o-clock-time-doodle-illustration-drawing-png-image_19048114.webp" alt="icon" class="sticker-doodle"><br>Part-time
+							</td>
+							<td>
+								<img src="https://www.concurrencylabs.com/img/posts/techtarget-aws-backup/techtarget-aws-backup.png" alt="icon" class="sticker-doodle"><br>More
+							</td>
+						</tr>
+					</table>
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-5746111ce930e4340aa34a9eb626a302_screen.jpg?ts=1671431883" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">HTML / CSS Developer Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-e089327a5c476ce5c70c74f7359c5898_screen.jpg?ts=1672291305" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">UI /UX Design Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					<!--Show all-->
+					<p class="hover" style="text-align:center; padding:1%;">Show all <i style="font-size:20px;" class="ri-arrow-right-long-line"></i></p>
+				</section>
+				
+				<!-- More jobs -->		
+				<section class="">
+					<h3>Top job picks for you</h3>
+					<p class="grey">Based on your profile, preferences, and activity like applies searches and saves</p>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://static.vecteezy.com/system/resources/thumbnails/047/656/219/small/abstract-logo-design-for-any-corporate-brand-business-company-vector.jpg" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Web Developer</p>
+								<p>Accenture in India <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> Pune Division</p>
+								<p class="small grey">1 month ago</p>
+							</div>
+						</div>
+						<span class="bold aside" style="text-align:right; width:fit-content; margin-bottom:23px;"><i class="ri-close-large-fill"></i></span>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://img.freepik.com/premium-vector/creative-elegant-abstract-minimalistic-logo-design-vector-any-brand-company_1253202-137644.jpg?semt=ais_hybrid&w=740&q=80" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Front-End Developer Intern</p>
+								<p>Dexter's Tech <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> India (Remote)</p>
+								<p class="small grey">Promoted</p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-5746111ce930e4340aa34a9eb626a302_screen.jpg?ts=1671431883" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">HTML / CSS Developer Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-e089327a5c476ce5c70c74f7359c5898_screen.jpg?ts=1672291305" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">UI /UX Design Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://static.vecteezy.com/system/resources/thumbnails/047/656/219/small/abstract-logo-design-for-any-corporate-brand-business-company-vector.jpg" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Web Developer</p>
+								<p>Accenture in India <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> Pune Division</p>
+								<p class="small grey">1 month ago</p>
+							</div>
+						</div>
+						<span class="bold aside" style="text-align:right; width:fit-content; margin-bottom:23px;"><i class="ri-close-large-fill"></i></span>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://img.freepik.com/premium-vector/creative-elegant-abstract-minimalistic-logo-design-vector-any-brand-company_1253202-137644.jpg?semt=ais_hybrid&w=740&q=80" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Front-End Developer Intern</p>
+								<p>Dexter's Tech <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> India (Remote)</p>
+								<p class="small grey">Promoted</p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-5746111ce930e4340aa34a9eb626a302_screen.jpg?ts=1671431883" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">HTML / CSS Developer Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-e089327a5c476ce5c70c74f7359c5898_screen.jpg?ts=1672291305" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">UI /UX Design Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://static.vecteezy.com/system/resources/thumbnails/047/656/219/small/abstract-logo-design-for-any-corporate-brand-business-company-vector.jpg" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Web Developer</p>
+								<p>Accenture in India <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> Pune Division</p>
+								<p class="small grey">1 month ago</p>
+							</div>
+						</div>
+						<span class="bold aside" style="text-align:right; width:fit-content; margin-bottom:23px;"><i class="ri-close-large-fill"></i></span>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://img.freepik.com/premium-vector/creative-elegant-abstract-minimalistic-logo-design-vector-any-brand-company_1253202-137644.jpg?semt=ais_hybrid&w=740&q=80" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Front-End Developer Intern</p>
+								<p>Dexter's Tech <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> India (Remote)</p>
+								<p class="small grey">Promoted</p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-5746111ce930e4340aa34a9eb626a302_screen.jpg?ts=1671431883" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">HTML / CSS Developer Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-e089327a5c476ce5c70c74f7359c5898_screen.jpg?ts=1672291305" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">UI /UX Design Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://static.vecteezy.com/system/resources/thumbnails/047/656/219/small/abstract-logo-design-for-any-corporate-brand-business-company-vector.jpg" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Web Developer</p>
+								<p>Accenture in India <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> Pune Division</p>
+								<p class="small grey">1 month ago</p>
+							</div>
+						</div>
+						<span class="bold aside" style="text-align:right; width:fit-content; margin-bottom:23px;"><i class="ri-close-large-fill"></i></span>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://img.freepik.com/premium-vector/creative-elegant-abstract-minimalistic-logo-design-vector-any-brand-company_1253202-137644.jpg?semt=ais_hybrid&w=740&q=80" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">Front-End Developer Intern</p>
+								<p>Dexter's Tech <span style="font-size:5px;"><i class="ri-circle-fill"></i></span> India (Remote)</p>
+								<p class="small grey">Promoted</p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					
+					<hr>
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-5746111ce930e4340aa34a9eb626a302_screen.jpg?ts=1671431883" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">HTML / CSS Developer Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					
+					<div class="span pointer">
+						<div class="abt pointer">
+							<img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/company-logo-design-template-e089327a5c476ce5c70c74f7359c5898_screen.jpg?ts=1672291305" alt="company logo" height="50px" width="50px" style=" border-radius:5px; margin:10px;">
+							<div style="padding-top:10px;">
+								<p class="bold blue">UI /UX Design Intern</p>
+								<p> <span style="font-size:5px;">Term Grid <i class="ri-circle-fill"></i></span> India Remote</p>
+								<p class="small grey">Promoted . <span class="bold" style="color:green;">Be an early applicant</span></p>
+							</div>
+						</div>
+						<p class="bold aside" style="text-align:right; margin-bottom:23px;"><i class="ri-close-large-fill"></i></p>
+					</div>
+					<hr>
+					<p class="grey hover bold" style="padding:2vh; text-align:center;">Search for more jobs <i class="ri-arrow-right-long-line"></i></p>
+				</section>
+			</section>
+			
+			<!--Messaging Drawer -->
+			<aside>
+				<input class="hidden" type="checkbox" id="message" name="message" value="message">
+				<header class="span">
+					<div class="flex msg"> 
+						<img class="msg-pfp" src="https://hips.hearstapps.com/hmg-prod/images/dog-puppy-on-garden-royalty-free-image-1586966191.jpg?crop=0.752xw:1.00xh;0.175xw,0&resize=1200:*" alt="profile pic">
+						<p style="font-size:19px; margin-left:10px; margin-top:10px;">Messaging</p>
+					</div>
+					<p class="font grey" style="padding-top:10px;">
+						<ul type="none" class="flex">
+							<li class="aside font"><i class="ri-more-fill"></i></li>
+							<li class="aside font"><i class="ri-edit-box-line"></i></li>
+							<label for="message"><li class="aside font messages"><i class="ri-arrow-down-wide-fill"></i></li></label>
+						</ul>
+					</p> 
+				</header>
+				<div class="visible">
+					<div class="span input">
+						<p class="p"><i class="ri-search-line"></i> Search messages</p>
+						<p class="p"><i class="ri-equalizer-line"></i></p>
+					</div>
+					<div class="flex">
+						<p class="type1 bold">Focused</p>
+						<p class="type bold">Other</p>
+					</div>
+					<img class="nothing" src="https://static.licdn.com/aero-v1/sc/h/eeol4w9o9de2j4gq699mzx79d" alt="No Messages Yet">
+					<p class="no p">No Messages Yet</p>
+					<p class="p">Reach out and start a conversation<br>to advance your career</p>
+					<p class="send bold">Send a Message</p>
+				</div>
+			</aside>
+		</main>
+		<!--   -->
+	</body>
+</html>
